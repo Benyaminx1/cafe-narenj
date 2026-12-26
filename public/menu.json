@@ -1,0 +1,200 @@
+[
+  {
+    "id": "narenj-latte",
+    "name": "لته نارنج",
+    "description": "اسپرسو دبل، شیر مخملی، سیروپ پوست نارنج و عسل طبیعی.",
+    "price": 185000,
+    "category": "قهوه گرم",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=70&auto=format&fit=crop",
+    "emoji": "☕",
+    "isSpecial": true,
+    "tags": ["پرطرفدار", "ویژه کافه"]
+  },
+  {
+    "id": "espresso-double",
+    "name": "اسپرسو دبل",
+    "description": "۱۰۰٪ عربیکای برشته‌شده متوسط با نت شکلات تلخ و فندق.",
+    "price": 95000,
+    "category": "قهوه گرم",
+    "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600&q=70&auto=format&fit=crop",
+    "emoji": "☕",
+    "isSpecial": false,
+    "tags": ["بدون قند", "گیاهی"]
+  },
+  {
+    "id": "americano",
+    "name": "آمریکانو",
+    "description": "اسپرسو دبل با آب داغ؛ سبک، خوش‌عطر و خالص.",
+    "price": 115000,
+    "category": "قهوه گرم",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=70&auto=format&fit=crop",
+    "emoji": "☕",
+    "isSpecial": false,
+    "tags": ["بدون قند", "گیاهی"]
+  },
+  {
+    "id": "cappuccino",
+    "name": "کاپوچینو کلاسیک",
+    "description": "اسپرسو، شیر گرم و فوم لطیف با عطر دارچین.",
+    "price": 140000,
+    "category": "قهوه گرم",
+    "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=70&auto=format&fit=crop",
+    "emoji": "☕",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "dark-mocha",
+    "name": "موکا شکلات تلخ",
+    "description": "اسپرسو غلیظ، شکلات تلخ ۷۰ درصد و شیر داغ.",
+    "price": 175000,
+    "category": "قهوه گرم",
+    "image": "https://images.unsplash.com/photo-1507807837335-4c6bda7fc803?w=600&q=70&auto=format&fit=crop",
+    "emoji": "☕",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "iced-latte",
+    "name": "آیس لته وانیل",
+    "description": "اسپرسو، شیر خنک، یخ و عصاره وانیل طبیعی.",
+    "price": 165000,
+    "category": "نوشیدنی سرد",
+    "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🧋",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "cold-brew-narenj",
+    "name": "کلد برو نارنج",
+    "description": "قهوه دم‌سرد ۱۶ ساعته با برش نارنج تازه.",
+    "price": 160000,
+    "category": "نوشیدنی سرد",
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🧋",
+    "isSpecial": false,
+    "tags": ["بدون قند", "گیاهی", "ویژه کافه"]
+  },
+  {
+    "id": "iced-matcha",
+    "name": "آیس ماچا لته",
+    "description": "ماچای ژاپنی با شیر جو دوسر و یخ.",
+    "price": 195000,
+    "category": "نوشیدنی سرد",
+    "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🧋",
+    "isSpecial": false,
+    "tags": ["گیاهی", "بدون قند"]
+  },
+  {
+    "id": "fresh-lemonade",
+    "name": "لیموناد زعفران و نعناع",
+    "description": "لیموی تازه، نعناع کوبیده، زعفران و سودا.",
+    "price": 130000,
+    "category": "نوشیدنی سرد",
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🧋",
+    "isSpecial": false,
+    "tags": ["گیاهی"]
+  },
+  {
+    "id": "berry-smoothie",
+    "name": "اسموتی توت‌فرنگی و موز",
+    "description": "توت‌فرنگی تازه، موز و شیر بادام بدون شکر.",
+    "price": 175000,
+    "category": "نوشیدنی سرد",
+    "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🧋",
+    "isSpecial": false,
+    "tags": ["بدون قند", "گیاهی"]
+  },
+  {
+    "id": "tiramisu",
+    "name": "تیرامیسو خانگی",
+    "description": "لیدی‌فینگر آغشته به اسپرسو، ماسکارپونه و کاکائو تلخ.",
+    "price": 195000,
+    "category": "کیک و دسر",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍰",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "berry-cheesecake",
+    "name": "چیزکیک توت وحشی",
+    "description": "کرم پنیر ماسکارپونه روی بیسکویت دارچینی با سس تمشک.",
+    "price": 210000,
+    "category": "کیک و دسر",
+    "image": "https://images.unsplash.com/photo-1578294178395-72e8dd5d0559?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍰",
+    "isSpecial": false,
+    "tags": ["پرطرفدار", "ویژه کافه"]
+  },
+  {
+    "id": "butter-croissant",
+    "name": "کروسان کره‌ای تازه",
+    "description": "پخت روز، ترد و لایه‌لایه با کره طبیعی.",
+    "price": 125000,
+    "category": "کیک و دسر",
+    "image": "https://images.unsplash.com/photo-1623334044303-241021148842?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🥐",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "chocolate-brownie",
+    "name": "براونی شکلات و گردو",
+    "description": "فاج شکلاتی گرم و مرطوب با گردوی برشته.",
+    "price": 155000,
+    "category": "کیک و دسر",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍰",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "avocado-toast",
+    "name": "تُست آووکادو و تخم‌مرغ",
+    "description": "نان خمیرترش، پوره آووکادو، تخم‌مرغ عسلی و کنجد.",
+    "price": 265000,
+    "category": "صبحانه",
+    "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍳",
+    "isSpecial": false,
+    "tags": ["پرطرفدار", "بدون قند"]
+  },
+  {
+    "id": "shakshuka",
+    "name": "شاکشوکا گوجه و فلفل",
+    "description": "تخم‌مرغ در سس گوجه کبابی، فلفل و نان داغ.",
+    "price": 255000,
+    "category": "صبحانه",
+    "image": "https://images.unsplash.com/photo-1498602753442-dfa7a49fc9c4?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍳",
+    "isSpecial": false,
+    "tags": ["بدون قند", "ویژه کافه"]
+  },
+  {
+    "id": "berry-pancakes",
+    "name": "پنکیک عسل و میوه فصل",
+    "description": "پنکیک پفکی گرم با کره، عسل و توت تازه.",
+    "price": 230000,
+    "category": "صبحانه",
+    "image": "https://images.unsplash.com/photo-1506458539166-34079f9e1d2c?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍳",
+    "isSpecial": false,
+    "tags": ["پرطرفدار"]
+  },
+  {
+    "id": "herb-omelette",
+    "name": "املت سبزیجات و پنیر",
+    "description": "اسفناج تازه، قارچ، ریحان و پنیر چدار ذوب‌شده.",
+    "price": 220000,
+    "category": "صبحانه",
+    "image": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=600&q=70&auto=format&fit=crop",
+    "emoji": "🍳",
+    "isSpecial": false,
+    "tags": ["بدون قند"]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "کافه نارنج",
+  "description": "منوی دیجیتال و تعاملی کافه نارنج با دسته‌بندی نوشیدنی‌های گرم و سرد، کیک و دسر و صبحانه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

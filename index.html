@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>کافه نارنج | منوی دیجیتال</title>
+    <meta
+      name="description"
+      content="منوی دیجیتال کافه نارنج: قهوه گرم، نوشیدنی سرد، کیک و دسر و صبحانه."
+    />
+    <meta property="og:title" content="کافه نارنج | منوی دیجیتال" />
+    <meta
+      property="og:description"
+      content="منوی دیجیتال کافه نارنج: قهوه گرم، نوشیدنی سرد، کیک و دسر و صبحانه."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FBF5EC" />
+    <!-- Multi-weight open-source fallback for devices without local/self-hosted IRANSansX -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('narenj-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (!saved && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#11100F');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
